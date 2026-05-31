@@ -1,0 +1,10 @@
+{
+  "name": "Proyecto_N8N",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "n8n"
+  },
+  "dependencies": {
+    "n8n": "^2.8.4"
+  }
+}
